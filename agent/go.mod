@@ -3,7 +3,7 @@ module github.com/faizan1250/vBPF/agent
 go 1.26.11
 
 require (
-	github.com/coder/websocket v1.8.15
+	github.com/coder/websocket v1.8.16
 	github.com/rs/zerolog v1.35.1
 	github.com/stretchr/testify v1.12.1
 	golang.org/x/sys v0.50.0
